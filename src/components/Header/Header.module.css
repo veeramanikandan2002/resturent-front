@@ -1,0 +1,18 @@
+.container{
+    @apply flex justify-between px-[50px] py-6 bg-[#7f1714];
+    box-shadow:  1px 1px 10px rgba(0, 0, 0, 0.15);
+}
+ul{
+    @apply flex gap-5;
+
+}
+li{
+    @apply text-[16px] font-semibold text-[#c89f2f] 
+}
+.name{
+    @apply text-white font-bold text-[18px]
+}
+
+.active{
+    @apply bg-[#c69d30] px-[10px] py-[5px] rounded-[5px] text-white;
+}

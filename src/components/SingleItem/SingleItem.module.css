@@ -1,0 +1,65 @@
+/* Popup styles */
+.popupOverlay {
+  @apply fixed inset-0 bg-[rgba(0,0,0,0.45)] backdrop-blur-[6px] flex justify-center items-center z-[1111];
+}
+
+.popupContent {
+  @apply bg-white rounded-[12px] px-[20px] pt-[40px] pb-[20px] max-w-[500px] w-[90%] relative z-[99999] ;
+  animation: fadeIn 0.3s ease;
+}
+
+.closeBtn {
+@apply absolute top-0 right-[12px] border-none bg-transparent text-[1.5rem] cursor-pointer;
+}
+
+.image{
+  @apply w-full h-[250px] pb-[10px]
+}
+.foodDetails{
+    @apply flex flex-col gap-2  pb-[10px]; 
+}
+ h2 {
+     @apply font-bold text-[18px] text-black;
+ }
+
+ .Price{
+@apply text-[16px] font-semibold ;
+
+ }
+ 
+ .Price span{
+    @apply mr-[5px] line-through text-[red] text-[14px];
+ }
+ .discription{
+    @apply font-semibold text-[15px];
+   display: -webkit-box;
+  -webkit-line-clamp: 1; 
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+ }
+
+ .ordreBtn{
+  @apply w-full bg-[blue] text-white font-medium text-[15px] rounded-[10px] justify-center flex items-center py-[10px];
+ }
+
+ .quantityBtn{
+  @apply flex  gap-[5px];
+ }
+
+ .quantityBtn button{
+  @apply   bg-[grey] font-bold border border-[grey] h-fit w-fit px-[5px] rounded-[3px];
+ }
+ .quantityBtn p{
+  @apply text-[14px] font-semibold flex justify-center items-center ;
+ }
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+

@@ -1,0 +1,31 @@
+
+.imageContainer img{
+    @apply object-cover h-[250px] w-full rounded-t-[10px] ;
+    transition: transform 0.5s ease-in-out;
+}
+.imageContainer img:hover{
+ transform: scale(1.1);
+}
+
+.foodDetails{
+    @apply flex flex-col gap-2 px-[10px] pb-[10px]; 
+}
+ h3 {
+     @apply font-bold text-[18px] text-black;
+ }
+
+ .Price{
+@apply text-[16px] font-semibold ;
+
+ }
+ 
+ .Price span{
+    @apply mr-[5px] line-through text-[red] text-[14px];
+ }
+ .discription{
+    @apply font-semibold text-[15px];
+   display: -webkit-box;
+  -webkit-line-clamp: 1; 
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+ }
